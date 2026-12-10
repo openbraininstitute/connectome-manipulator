@@ -104,7 +104,7 @@ the main (upstream) repository:
     git pull --ff upstream master
     ```
 
-[github]: https://github.com/BlueBrain/connectome-manipulator
+[github]: https://github.com/openbraininstitute/connectome-manipulator
 
 # How to extend
 
