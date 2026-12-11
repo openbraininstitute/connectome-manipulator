@@ -112,6 +112,7 @@ html_theme_options = {
         },
     ],
     "navbar_align": "left",
+    "header_links_before_dropdown": 4,
 }
 
 # Theme options are theme-specific and customize the look and feel of a theme
